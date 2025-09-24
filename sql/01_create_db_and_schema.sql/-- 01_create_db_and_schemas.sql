@@ -1,0 +1,7 @@
+
+-- 01_create_db_and_schemas.sql
+-- Create project database and schemas
+CREATE DATABASE CUSTOMER_DATA;
+
+CREATE SCHEMA CUSTOMER_DATA.RAW_DATA;
+CREATE SCHEMA CUSTOMER_DATA.FLATTEN_DATA;
